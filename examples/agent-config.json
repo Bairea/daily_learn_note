@@ -1,0 +1,7 @@
+{
+  "storage_dir": ".agent_data",
+  "vector_enabled": true,
+  "top_k": 5,
+  "review_batch_size": 5,
+  "log_level": "INFO"
+}
